@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "titulo": "E-commerce Moderno",
+    "categoria": "Web Development",
+    "imagem": "/images/projeto1.jpg",
+    "descricao": "Desenvolvimento de uma plataforma de e-commerce rápida e responsiva, utilizando Next.js para renderização no servidor (SSR) e integração com API RESTful. O foco foi na usabilidade e performance.",
+    "tecnologias": ["Next.js", "React", "Node.js", "MongoDB", "Bootstrap 5"]
+  },
+  {
+    "id": 2,
+    "titulo": "App Mobile de Tarefas",
+    "categoria": "Mobile Design",
+    "imagem": "/images/projeto2.jpg",
+    "descricao": "Design UI/UX completo para um aplicativo mobile de gerenciamento de tarefas. O design é minimalista, com paleta de cores escura para maior conforto visual. Protótipo criado no Figma.",
+    "tecnologias": ["Figma", "UI/UX", "Prototipagem"]
+  },
+  {
+    "id": 3,
+    "titulo": "Branding para Startup",
+    "categoria": "Branding & Design",
+    "imagem": "/images/projeto3.jpg",
+    "descricao": "Criação de identidade visual completa, incluindo logo, paleta de cores, tipografia e diretrizes de marca para uma nova startup de tecnologia. O conceito se baseou em crescimento e inovação.",
+    "tecnologias": ["Adobe Illustrator", "Branding", "Tipografia"]
+  },
+  {
+    "id": 4,
+    "titulo": "Landing Page Promocional",
+    "categoria": "Web Development",
+    "imagem": "/images/projeto4.jpg",
+    "descricao": "Desenvolvimento de uma Landing Page otimizada para conversão, com foco em SEO e carregamento rápido. Implementado formulário de contato com validação e integração com serviço de e-mail marketing.",
+    "tecnologias": ["Next.js", "SEO", "HTML5", "Sass"]
+  },
+    {
+    "id": 5,
+    "titulo": "E-commerce Moderno",
+    "categoria": "Web Development",
+    "imagem": "/images/projeto1.jpg",
+    "descricao": "Desenvolvimento de uma plataforma de e-commerce rápida e responsiva, utilizando Next.js para renderização no servidor (SSR) e integração com API RESTful. O foco foi na usabilidade e performance.",
+    "tecnologias": ["Next.js", "React", "Node.js", "MongoDB", "Bootstrap 5"]
+  },
+  {
+    "id": 6,
+    "titulo": "App Mobile de Tarefas",
+    "categoria": "Mobile Design",
+    "imagem": "/images/projeto2.jpg",
+    "descricao": "Design UI/UX completo para um aplicativo mobile de gerenciamento de tarefas. O design é minimalista, com paleta de cores escura para maior conforto visual. Protótipo criado no Figma.",
+    "tecnologias": ["Figma", "UI/UX", "Prototipagem"]
+  },
+  {
+    "id": 7,
+    "titulo": "Branding para Startup",
+    "categoria": "Branding & Design",
+    "imagem": "/images/projeto3.jpg",
+    "descricao": "Criação de identidade visual completa, incluindo logo, paleta de cores, tipografia e diretrizes de marca para uma nova startup de tecnologia. O conceito se baseou em crescimento e inovação.",
+    "tecnologias": ["Adobe Illustrator", "Branding", "Tipografia"]
+  },
+  {
+    "id": 8,
+    "titulo": "Landing Page Promocional",
+    "categoria": "Web Development",
+    "imagem": "/images/projeto4.jpg",
+    "descricao": "Desenvolvimento de uma Landing Page otimizada para conversão, com foco em SEO e carregamento rápido. Implementado formulário de contato com validação e integração com serviço de e-mail marketing.",
+    "tecnologias": ["Next.js", "SEO", "HTML5", "Sass"]
+  }
+]
